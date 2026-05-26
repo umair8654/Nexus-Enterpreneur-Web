@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-sans text-gray-900 antialiased;
+  }
+}
+
+@layer components {
+  .nexus-calendar {
+    @apply border-0 w-full;
+  }
+
+  .nexus-calendar .react-calendar__tile--active {
+    @apply bg-primary-600 text-white rounded-lg;
+  }
+
+  .nexus-calendar .react-calendar__tile--now {
+    @apply bg-primary-50 text-primary-800 rounded-lg;
+  }
+
+  .nexus-calendar .react-calendar__navigation button {
+    @apply text-gray-700 font-medium min-w-[44px];
+  }
+
+  .nexus-calendar-has-event {
+    @apply relative;
+  }
+
+  .nexus-calendar-has-event::after {
+    content: '';
+    @apply absolute bottom-1 left-1/2 -translate-x-1/2 w-1.5 h-1.5 bg-primary-500 rounded-full;
+  }
+
+  .dashboard-stat-card {
+    @apply transition-shadow duration-200 hover:shadow-lg;
+  }
+}
